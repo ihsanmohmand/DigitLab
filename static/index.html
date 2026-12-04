@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DigitLab — AI Digit Recognition</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/style.css"></head>
+<body><main class="shell">
+<nav><a class="brand"><b>D</b> digit<span>lab</span></a><div class="online"><i></i> CNN MODEL ONLINE</div></nav>
+<header><div class="eyebrow">✦ POWERED BY YOUR PYTORCH CNN</div><h1>Turn your handwriting<br><span>into intelligence.</span></h1>
+<p>Draw any number from 0 to 9. Let your neural network do the thinking.</p></header>
+<section class="workspace">
+<article class="panel"><div class="heading"><div><small>01 / INPUT</small><h2>Draw a digit</h2></div><label>Mouse or touch</label></div>
+<div class="canvas-wrap"><canvas id="canvas" width="280" height="280"></canvas><div id="placeholder">✳<small>Your canvas is ready</small></div></div>
+<div class="tools"><span>● WHITE INK · BLACK CANVAS</span><button id="clear">↺ Clear canvas</button></div>
+<button class="predict" id="predict">Recognize digit <b>→</b></button><p class="note">Your drawing is processed by your local model.</p></article>
+<article class="panel result"><div class="heading"><div><small>02 / PREDICTION</small><h2>AI result</h2></div><label class="live">LIVE INFERENCE</label></div>
+<div id="result" class="result-main"><div class="empty">✳<h3>Waiting for input</h3><p>Your prediction will appear here.</p></div></div>
+<div class="divider"></div><div class="heading prob-heading"><div><small>03 / MODEL OUTPUT</small><h3>Class probabilities</h3></div><label>0—9</label></div>
+<div id="bars" class="bars"><p class="muted">Probability breakdown will appear here.</p></div></article>
+</section><footer><span>DigitLab · MNIST classifier</span><span>BUILT WITH PYTORCH + FASTAPI</span></footer>
+</main><script src="/static/script.js"></script></body></html>
