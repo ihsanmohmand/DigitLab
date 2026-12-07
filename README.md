@@ -8,6 +8,8 @@ Draw a digit from **0 to 9** and let a PyTorch convolutional neural network pred
 
 ## Interface
 
+This is a new interface add by ihsan ullah
+
 ![alt text](image.png)
 
 ## Features
